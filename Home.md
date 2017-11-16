@@ -1,3 +1,3 @@
 Welcome to the InstaClone wiki!
 
-+[MVP List](mvp list)
+[Component Hierarchy](https://github.com/Tyler-Chi/InstaClone/wiki/Component-Hierachy)
